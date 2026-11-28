@@ -1235,6 +1235,18 @@
       "votos_reddit": 33702,
       "nivel": 2.0,
       "postado_em": "2026-11-28T15:00:46-03:00"
+    },
+    {
+      "id_mensagem": "1576311905381781536",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1y7dg1q",
+      "subreddit": "ProgrammerHumor",
+      "categoria": "🤓 Nerd",
+      "titulo": "heDiscoveredCoding",
+      "link": "https://redd.it/1y7dg1q",
+      "imagem": "https://i.redd.it/gzapu4hvaa4i1.png",
+      "votos_reddit": 10883,
+      "postado_em": "2026-11-28T16:00:39-03:00"
     }
   ],
   "rankings": [

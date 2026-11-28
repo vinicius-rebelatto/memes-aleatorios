@@ -1,5 +1,5 @@
 {
-  "regua": 4.85,
+  "regua": 5.0,
   "afinidade": {
     "2meirl4meirl": 0.0,
     "ARAM": 0.7,
@@ -7,7 +7,7 @@
     "DiretoDoZapZap": 0.0,
     "Gamingcirclejerk": 0.0,
     "HUEstation": -1.0,
-    "HistoryMemes": 0.7,
+    "HistoryMemes": 1.05,
     "HolUp": 0.85,
     "LeagueOfMemes": -0.05,
     "MemesBR": 0.0,
@@ -22,6 +22,7 @@
     "dankmemes": 0.0,
     "dontstarve": -1.45,
     "eu_nvr": 2.1,
+    "funny": 0.0,
     "gamememes": 0.7,
     "jogatina": 0.7,
     "me_irl": 0.25,
@@ -39,7 +40,7 @@
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -0.75,
     "😂 Gerais": 0.3,
-    "🤓 Nerd": 0.15
+    "🤓 Nerd": 0.3
   },
   "evolucao": [
     {
@@ -82,16 +83,13 @@
     {
       "quando": "2026-11-26T20:00:49-03:00",
       "regua": 4.85
+    },
+    {
+      "quando": "2026-11-28T16:00:39-03:00",
+      "regua": 5.0
     }
   ],
   "votos_contados": {
-    "1573769974076678275": {
-      "engracado": 1,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1573775709636268383": {
       "engracado": 2,
       "curti": 0,
@@ -772,7 +770,7 @@
       "passou_do_ponto": 0
     },
     "1576251492720185357": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -789,7 +787,14 @@
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
-      "mais_pesado": 0,
+      "mais_pesado": 1,
+      "passou_do_ponto": 0
+    },
+    "1576296823100936253": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 1,
       "passou_do_ponto": 0
     }
   }
