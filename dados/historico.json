@@ -1396,6 +1396,18 @@
       "votos_reddit": 9399,
       "nivel": 3.0,
       "postado_em": "2026-11-29T10:00:40-03:00"
+    },
+    {
+      "id_mensagem": "1576598830391103491",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1y7q0tq",
+      "subreddit": "ProgrammerHumor",
+      "categoria": "🤓 Nerd",
+      "titulo": "inheritanceInCobol",
+      "link": "https://redd.it/1y7q0tq",
+      "imagem": "https://i.redd.it/g9w6fbzoqd4i1.png",
+      "votos_reddit": 13888,
+      "postado_em": "2026-11-29T11:00:50-03:00"
     }
   ],
   "rankings": [
