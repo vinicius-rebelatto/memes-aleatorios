@@ -3,28 +3,28 @@
   "afinidade": {
     "2meirl4meirl": 0.0,
     "ARAM": 0.7,
-    "ComedyCemetery": -0.35,
-    "DiretoDoZapZap": 0.0,
-    "Gamingcirclejerk": 0.35,
-    "HUEstation": -1.0,
-    "HistoryMemes": 1.4,
+    "ComedyCemetery": -0.7,
+    "DiretoDoZapZap": 0.7,
+    "Gamingcirclejerk": 0.0,
+    "HUEstation": -0.65,
+    "HistoryMemes": 1.05,
     "HolUp": 0.85,
-    "LeagueOfMemes": -0.05,
+    "LeagueOfMemes": 0.3,
     "MemesBR": 0.0,
     "MemesBrasil": -0.35,
     "Minecraft2": -0.7,
     "MinecraftMemes": -1.0,
-    "PhoenixSC": -0.7,
+    "PhoenixSC": -1.05,
     "PrequelMemes": -0.35,
-    "ProgrammerHumor": 0.0,
+    "ProgrammerHumor": 0.35,
     "SKTT1": -1.05,
     "ShitpostBR": -1.0,
     "circojeca": 0.5,
     "dankmemes": 0.0,
     "dontstarve": -1.45,
     "eu_nvr": 2.45,
-    "funny": 0.0,
-    "gamememes": 0.7,
+    "funny": -0.35,
+    "gamememes": 1.05,
     "jogatina": 0.7,
     "me_irl": 0.25,
     "shittyskylines": 0.0,
@@ -33,14 +33,14 @@
     "wholesomememes": 0.7
   },
   "afinidade_categorias": {
-    "⚔️ League of Legends": -0.3,
-    "⛏️ Minecraft": -0.45,
-    "🇧🇷 Brasileiros": 0.45,
-    "🌀 Absurdos": -0.45,
+    "⚔️ League of Legends": -0.15,
+    "⛏️ Minecraft": -0.6,
+    "🇧🇷 Brasileiros": 0.9,
+    "🌀 Absurdos": -0.6,
     "🎮 Jogos em geral": 0.75,
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -0.75,
-    "😂 Gerais": 0.3,
+    "😂 Gerais": 0.15,
     "🤓 Nerd": 0.45
   },
   "evolucao": [
@@ -703,7 +703,7 @@
     "1576040123446075572": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -717,34 +717,34 @@
     "1576070303946248312": {
       "engracado": 1,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576085458017067121": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576100543305089167": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576206201270698200": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576221340283969576": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
@@ -766,12 +766,12 @@
     "1576266612267290734": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576281723451343071": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 1,
@@ -780,27 +780,27 @@
     "1576296823100936253": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 1,
       "passou_do_ponto": 0
     },
     "1576311905381781536": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576327002787418293": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576342102130823338": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
@@ -808,18 +808,25 @@
     "1576357218268225637": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576372299215671447": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1576387397313237002": {
+      "engracado": 1,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1576402500976771135": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
