@@ -1545,6 +1545,18 @@
       "votos_reddit": 2919,
       "nivel": 3.0,
       "postado_em": "2026-11-29T22:00:42-03:00"
+    },
+    {
+      "id_mensagem": "1576780000831602718",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1y507pk",
+      "subreddit": "ProgrammerHumor",
+      "categoria": "🤓 Nerd",
+      "titulo": "devAndProject",
+      "link": "https://redd.it/1y507pk",
+      "imagem": "https://i.redd.it/6necvnddcp3i1.png",
+      "votos_reddit": 7504,
+      "postado_em": "2026-11-29T23:00:44-03:00"
     }
   ],
   "rankings": [
