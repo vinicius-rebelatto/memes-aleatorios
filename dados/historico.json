@@ -1520,12 +1520,28 @@
       "votos_reddit": 211,
       "nivel": 4.0,
       "postado_em": "2026-11-29T20:00:45-03:00"
+    },
+    {
+      "id_mensagem": "1576749782142025819",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1y68gb6",
+      "subreddit": "gamememes",
+      "categoria": "🎮 Jogos em geral",
+      "titulo": "We shall play peak games instead of Boyfriend Simulator",
+      "link": "https://redd.it/1y68gb6",
+      "imagem": "https://i.redd.it/ysq162pw304i1.png",
+      "votos_reddit": 51,
+      "postado_em": "2026-11-29T21:00:39-03:00"
     }
   ],
   "rankings": [
     {
       "id_mensagem": "1574215093892161637",
       "postado_em": "2026-11-22T21:08:45-03:00"
+    },
+    {
+      "id_mensagem": "1576749802392129608",
+      "postado_em": "2026-11-29T21:00:39-03:00"
     }
   ]
 }
