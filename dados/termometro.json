@@ -32,7 +32,7 @@
     "shittyskylines": -0.35,
     "surrealmemes": -0.7,
     "terriblefacebookmemes": -0.35,
-    "wholesomememes": 0.7
+    "wholesomememes": 0.35
   },
   "afinidade_categorias": {
     "⚔️ League of Legends": -0.15,
@@ -42,7 +42,7 @@
     "🎮 Jogos em geral": 0.75,
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -0.9,
-    "😂 Gerais": 0.15,
+    "😂 Gerais": 0.0,
     "🤓 Nerd": 0.45
   },
   "evolucao": [
@@ -895,6 +895,13 @@
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1576795102054060042": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     }
