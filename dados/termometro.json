@@ -23,6 +23,7 @@
     "circojeca": 0.5,
     "comedyheaven": 0.35,
     "dankmemes": -0.35,
+    "darkmemers": 0.0,
     "dontstarve": -1.45,
     "eu_nvr": 2.8,
     "funny": -0.35,
@@ -95,20 +96,6 @@
     }
   ],
   "votos_contados": {
-    "1574771752817528913": {
-      "engracado": 1,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1574786865763057724": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1574801966087803083": {
       "engracado": 0,
       "curti": 0,
@@ -964,6 +951,13 @@
       "passou_do_ponto": 0
     },
     "1577293389349523532": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1577308478190653485": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
