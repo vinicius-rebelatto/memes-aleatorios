@@ -1,5 +1,5 @@
 {
-  "regua": 5.0,
+  "regua": 4.85,
   "afinidade": {
     "2meirl4meirl": 0.0,
     "ARAM": 0.7,
@@ -33,7 +33,7 @@
     "memes": 0.35,
     "oldpeoplefacebook": 0.0,
     "pcmasterrace": 0.35,
-    "shittyskylines": -0.35,
+    "shittyskylines": 0.0,
     "surrealmemes": -0.7,
     "terriblefacebookmemes": -0.35,
     "wholesomememes": 0.35
@@ -43,7 +43,7 @@
     "⛏️ Minecraft": -0.6,
     "🇧🇷 Brasileiros": 1.5,
     "🌀 Absurdos": -0.45,
-    "🎮 Jogos em geral": 0.9,
+    "🎮 Jogos em geral": 1.05,
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -0.9,
     "😂 Gerais": 0.15,
@@ -94,16 +94,13 @@
     {
       "quando": "2026-11-28T16:00:39-03:00",
       "regua": 5.0
+    },
+    {
+      "quando": "2026-12-01T15:00:45-03:00",
+      "regua": 4.85
     }
   ],
   "votos_contados": {
-    "1574832212803584174": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 1,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1574847271843926026": {
       "engracado": 0,
       "curti": 0,
@@ -931,7 +928,7 @@
       "passou_do_ponto": 0
     },
     "1577187734244556900": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -966,6 +963,13 @@
       "passou_do_ponto": 0
     },
     "1577353790137438349": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 1
+    },
+    "1577368899245179035": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
