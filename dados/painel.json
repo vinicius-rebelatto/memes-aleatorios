@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-01T23:00:44-03:00",
+  "atualizado_em": "2026-12-02T00:00:45-03:00",
   "regua": 4.85,
   "regua_texto": "4,8/5 🟩🟩🟨🟧🟥",
-  "regua_na_semana": "ficou parada",
+  "regua_na_semana": "🧊 desceu 0,1",
   "horarios": "de hora em hora, das 9h às 2h",
   "ranking": "domingo às 21h",
   "votos_para_remover": 3,
@@ -280,7 +280,6 @@
     "SKTT1"
   ],
   "recentes": [
-    "https://redd.it/1y5lvrb",
     "https://redd.it/1y7qzyw",
     "https://redd.it/1y5xbd2",
     "https://redd.it/1y7c3pd",
@@ -333,6 +332,7 @@
     "https://redd.it/1xx9myp",
     "https://redd.it/1y2krvn",
     "https://redd.it/1ya1n03",
-    "https://redd.it/1y9v935"
+    "https://redd.it/1y9v935",
+    "https://redd.it/1yajuqq"
   ]
 }
