@@ -10,8 +10,8 @@
     "HUEstation": -0.3,
     "HistoryMemes": 1.05,
     "HolUp": 0.85,
-    "LeagueOfMemes": 1.0,
-    "MemesBR": 0.0,
+    "LeagueOfMemes": 1.35,
+    "MemesBR": -0.35,
     "MemesBrasil": 0.0,
     "Minecraft2": -0.7,
     "MinecraftMemes": -1.0,
@@ -39,9 +39,9 @@
     "wholesomememes": 0.35
   },
   "afinidade_categorias": {
-    "⚔️ League of Legends": 0.15,
+    "⚔️ League of Legends": 0.3,
     "⛏️ Minecraft": -0.6,
-    "🇧🇷 Brasileiros": 1.5,
+    "🇧🇷 Brasileiros": 1.35,
     "🌀 Absurdos": -0.45,
     "🎮 Jogos em geral": 1.05,
     "👴 Memes de velho": -0.15,
@@ -101,13 +101,6 @@
     }
   ],
   "votos_contados": {
-    "1575315356195491903": {
-      "engracado": 1,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1575330446672396290": {
       "engracado": 0,
       "curti": 0,
@@ -935,7 +928,7 @@
       "passou_do_ponto": 0
     },
     "1577746369022533694": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -977,6 +970,13 @@
       "passou_do_ponto": 0
     },
     "1577836977309614101": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 1,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1577852073670746252": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
