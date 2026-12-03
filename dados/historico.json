@@ -2305,6 +2305,18 @@
       "votos_reddit": 59,
       "nivel": 3.0,
       "postado_em": "2026-12-03T11:00:43-03:00"
+    },
+    {
+      "id_mensagem": "1578063463459061881",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1ya91o2",
+      "subreddit": "pcmasterrace",
+      "categoria": "🎮 Jogos em geral",
+      "titulo": "After a week of work, I stripped down Windows 11 22H2 x64 to a 900 MB ISO (3.6 GB installed) that installs in seconds and idles at 463 MB of RAM",
+      "link": "https://redd.it/1ya91o2",
+      "imagem": "https://i.redd.it/5nltm9a5ez4i1.png",
+      "votos_reddit": 3202,
+      "postado_em": "2026-12-03T12:00:45-03:00"
     }
   ],
   "rankings": [
