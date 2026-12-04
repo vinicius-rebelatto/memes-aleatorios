@@ -1,11 +1,11 @@
 {
   "regua": 4.85,
   "afinidade": {
-    "2meirl4meirl": 0.0,
+    "2meirl4meirl": -0.35,
     "ARAM": 0.7,
     "BikiniBottomTwitter": 0.0,
     "ComedyCemetery": -0.7,
-    "DiretoDoZapZap": 1.05,
+    "DiretoDoZapZap": 1.4,
     "Gamingcirclejerk": 0.0,
     "HUEstation": -0.3,
     "HistoryMemes": 1.05,
@@ -14,7 +14,7 @@
     "MemesBR": -0.35,
     "MemesBrasil": 0.0,
     "Minecraft2": -0.7,
-    "MinecraftMemes": -1.0,
+    "MinecraftMemes": -1.35,
     "PhoenixSC": -1.05,
     "PrequelMemes": -0.35,
     "ProgrammerHumor": 0.35,
@@ -25,7 +25,7 @@
     "dankmemes": -0.35,
     "darkmemers": 0.0,
     "dontstarve": -1.45,
-    "eu_nvr": 2.8,
+    "eu_nvr": 2.45,
     "funny": -0.35,
     "gamememes": 1.4,
     "jogatina": 0.7,
@@ -40,12 +40,12 @@
   },
   "afinidade_categorias": {
     "⚔️ League of Legends": 0.3,
-    "⛏️ Minecraft": -0.6,
+    "⛏️ Minecraft": -0.75,
     "🇧🇷 Brasileiros": 1.35,
     "🌀 Absurdos": -0.45,
     "🎮 Jogos em geral": 1.05,
     "👴 Memes de velho": -0.15,
-    "💀 Humor pesado": -0.9,
+    "💀 Humor pesado": -1.05,
     "😂 Gerais": 0.15,
     "🤓 Nerd": 0.45
   },
@@ -101,13 +101,6 @@
     }
   ],
   "votos_contados": {
-    "1575949528127770796": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 3,
-      "mais_pesado": 1,
-      "passou_do_ponto": 0
-    },
     "1575964614775017552": {
       "engracado": 0,
       "curti": 2,
@@ -874,7 +867,7 @@
     "1578154045078503546": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -914,7 +907,7 @@
       "passou_do_ponto": 0
     },
     "1578244639813533757": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -930,7 +923,7 @@
     "1578274829218480140": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -965,7 +958,7 @@
     "1578440957559578818": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -977,6 +970,13 @@
       "passou_do_ponto": 0
     },
     "1578471141666721862": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1578486240590954638": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
