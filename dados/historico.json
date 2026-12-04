@@ -2619,6 +2619,19 @@
       "votos_reddit": 42,
       "nivel": 4.0,
       "postado_em": "2026-12-04T18:00:41-03:00"
+    },
+    {
+      "id_mensagem": "1578531535529971803",
+      "fonte": "reddit",
+      "chave": "https://redd.it/wjzoa5",
+      "subreddit": "darkmemers",
+      "categoria": "💀 Humor pesado",
+      "titulo": "Test 2",
+      "link": "https://redd.it/wjzoa5",
+      "imagem": "https://i.redd.it/0m95p6nxyng91.jpg",
+      "votos_reddit": 1254,
+      "nivel": 5.0,
+      "postado_em": "2026-12-04T19:00:43-03:00"
     }
   ],
   "rankings": [
