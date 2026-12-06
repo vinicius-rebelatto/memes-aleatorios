@@ -20,6 +20,7 @@
     "ProgrammerHumor": 0.35,
     "SKTT1": -1.05,
     "ShitpostBR": -1.0,
+    "boomershumor": 0.0,
     "circojeca": 0.5,
     "comedyheaven": 0.35,
     "dankmemes": -0.35,
@@ -101,13 +102,6 @@
     }
   ],
   "votos_contados": {
-    "1576447833672785961": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1576462963425148980": {
       "engracado": 0,
       "curti": 0,
@@ -977,6 +971,13 @@
       "passou_do_ponto": 0
     },
     "1578969412914909385": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1578984523989909504": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
