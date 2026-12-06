@@ -32,7 +32,7 @@
     "me_irl": 0.25,
     "memes": 0.35,
     "oldpeoplefacebook": 0.0,
-    "pcmasterrace": 0.35,
+    "pcmasterrace": 0.7,
     "shittyskylines": 0.0,
     "surrealmemes": -0.7,
     "terriblefacebookmemes": -0.35,
@@ -43,7 +43,7 @@
     "⛏️ Minecraft": -0.75,
     "🇧🇷 Brasileiros": 1.35,
     "🌀 Absurdos": -0.45,
-    "🎮 Jogos em geral": 1.05,
+    "🎮 Jogos em geral": 1.2,
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -1.05,
     "😂 Gerais": 0.15,
@@ -101,20 +101,6 @@
     }
   ],
   "votos_contados": {
-    "1576402500976771135": {
-      "engracado": 0,
-      "curti": 1,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1576417597661122601": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 1,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1576432697486614540": {
       "engracado": 0,
       "curti": 0,
@@ -978,6 +964,13 @@
     },
     "1578924123961425940": {
       "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1578939214345801939": {
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
