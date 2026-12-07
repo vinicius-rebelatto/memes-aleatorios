@@ -3092,6 +3092,18 @@
       "votos_reddit": 28193,
       "nivel": 2.0,
       "postado_em": "2026-12-06T20:00:40-03:00"
+    },
+    {
+      "id_mensagem": "1579286511738687639",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1y9byna",
+      "subreddit": "PrequelMemes",
+      "categoria": "🤓 Nerd",
+      "titulo": "Bravo George",
+      "link": "https://redd.it/1y9byna",
+      "imagem": "https://i.redd.it/zvzpup1cxr4i1.gif",
+      "votos_reddit": 5822,
+      "postado_em": "2026-12-06T21:00:41-03:00"
     }
   ],
   "rankings": [
@@ -3102,6 +3114,10 @@
     {
       "id_mensagem": "1576749802392129608",
       "postado_em": "2026-11-29T21:00:39-03:00"
+    },
+    {
+      "id_mensagem": "1579286529367478414",
+      "postado_em": "2026-12-06T21:00:41-03:00"
     }
   ]
 }
