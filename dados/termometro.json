@@ -102,20 +102,6 @@
     }
   ],
   "votos_contados": {
-    "1576991385893077127": {
-      "engracado": 1,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1577006506384298045": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1577021591857139876": {
       "engracado": 0,
       "curti": 1,
@@ -978,6 +964,13 @@
       "passou_do_ponto": 0
     },
     "1579513023125520565": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1579528101032108113": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
