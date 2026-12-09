@@ -5,11 +5,11 @@
     "ARAM": 0.7,
     "BikiniBottomTwitter": 0.0,
     "ComedyCemetery": -0.7,
-    "DiretoDoZapZap": 1.4,
+    "DiretoDoZapZap": 2.8,
     "Gamingcirclejerk": 0.0,
     "HUEstation": -0.3,
     "HistoryMemes": 1.05,
-    "HolUp": 0.85,
+    "HolUp": 1.2,
     "LeagueOfMemes": 1.35,
     "MemesBR": -0.35,
     "MemesBrasil": 0.0,
@@ -42,11 +42,11 @@
   "afinidade_categorias": {
     "⚔️ League of Legends": 0.3,
     "⛏️ Minecraft": -0.75,
-    "🇧🇷 Brasileiros": 1.35,
+    "🇧🇷 Brasileiros": 1.95,
     "🌀 Absurdos": -0.45,
     "🎮 Jogos em geral": 1.2,
     "👴 Memes de velho": -0.15,
-    "💀 Humor pesado": -1.05,
+    "💀 Humor pesado": -0.9,
     "😂 Gerais": 0.15,
     "🤓 Nerd": 0.45
   },
@@ -102,20 +102,6 @@
     }
   ],
   "votos_contados": {
-    "1577776629512544359": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1577791673419960451": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1577806766723301590": {
       "engracado": 0,
       "curti": 0,
@@ -922,8 +908,8 @@
       "passou_do_ponto": 0
     },
     "1580086822552211556": {
-      "engracado": 0,
-      "curti": 0,
+      "engracado": 2,
+      "curti": 2,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
@@ -950,7 +936,7 @@
       "passou_do_ponto": 0
     },
     "1580237791017828375": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -978,6 +964,13 @@
       "passou_do_ponto": 0
     },
     "1580298209383678023": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1580313288808599723": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
