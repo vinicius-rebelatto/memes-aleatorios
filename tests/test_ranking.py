@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta, timezone
 
-from conftest import DiscordFalso, reacao
+from conftest import DiscordFalso, reacao, snowflake
 
 from bot.config import Fonte
 from bot.fontes import Meme
@@ -123,13 +123,51 @@ def test_anuncio_nao_cita_fonte_que_saiu_do_config(tmp_path):
     assert "Em alta: r/eu_nvr" in corpo["embeds"][0]["fields"][0]["value"]
 
 
+def semana_de_verdade(tmp_path, dias_antes=(6, 5, 1)):
+    """Memes do bot com IDs do Discord de verdade, postados `dias_antes` do anúncio (FIM)."""
+    historico = Historico(tmp_path / "h.json")
+    mensagens = []
+    for numero, dias in enumerate(dias_antes, start=1):
+        quando = FIM - timedelta(days=dias)
+        id_mensagem = snowflake(int(quando.timestamp() * 1000))
+        meme = Meme(
+            fonte="reddit",
+            chave=f"https://redd.it/s{numero}",
+            imagem=f"https://i.redd.it/s{numero}.png",
+            link=f"https://redd.it/s{numero}",
+            subreddit="eu_nvr",
+        )
+        historico.registrar(meme, id_mensagem, quando)
+        mensagens.append(mensagem(id_mensagem, BOT, 1 + numero, do_bot=True))  # numero votos
+    return historico, mensagens
+
+
 def test_anunciar_posta_e_registra_no_historico(config, tmp_path):
-    historico = preparar_historico(tmp_path)
-    discord = DiscordFalso(mensagens_da_semana(), bot_id=BOT)
+    historico, mensagens = semana_de_verdade(tmp_path)
+    discord = DiscordFalso(mensagens, bot_id=BOT)
     colocados = anunciar(discord, config, historico, Termometro(tmp_path / "t.json"), "555", FIM, log=lambda *_: None)
-    assert [c.mensagem_id for c in colocados] == ["1001", "2001", "1002"]
+    assert [c.votos for c in colocados] == [3, 2, 1]
     assert discord.enviadas[0]["corpo"]["embeds"][0]["title"] == "🏆 Meme da Semana"
     assert historico.ultimo_ranking() == FIM.date()
+    assert historico.rankings[-1]["colocados"] == [c.mensagem_id for c in colocados]
+
+
+def test_meme_da_semana_so_conta_memes_depois_do_ultimo_anuncio(config, tmp_path):
+    # o meme mais votado (3 votos) saiu 1 dia antes; o anúncio anterior foi há 3 dias
+    historico, mensagens = semana_de_verdade(tmp_path, dias_antes=(6, 2, 1))
+    historico.registrar_ranking("anuncio", FIM - timedelta(days=3))
+    discord = DiscordFalso(mensagens, bot_id=BOT)
+    colocados = anunciar(discord, config, historico, Termometro(tmp_path / "t.json"), "555", FIM, log=lambda *_: None)
+    assert [c.votos for c in colocados] == [3, 2]  # o de 6 dias atrás já concorreu na semana passada
+
+
+def test_meme_que_ja_foi_premiado_nao_ganha_de_novo(config, tmp_path):
+    historico, mensagens = semana_de_verdade(tmp_path)
+    campeao = mensagens[2]["id"]
+    historico.rankings.append({"id_mensagem": "x", "postado_em": "2026-01-01T21:00:00-03:00", "colocados": [campeao]})
+    discord = DiscordFalso(mensagens, bot_id=BOT)
+    colocados = anunciar(discord, config, historico, Termometro(tmp_path / "t.json"), "555", FIM, log=lambda *_: None)
+    assert campeao not in [c.mensagem_id for c in colocados]
 
 
 def test_curti_e_engracado_somam_no_meme_da_semana(tmp_path):

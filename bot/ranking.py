@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from .config import Config
-from .discord_api import Discord, link_da_mensagem
+from .discord_api import Discord, link_da_mensagem, ms_do_snowflake
 from .historico import Historico
 from .termometro import Termometro, numero_br
 from .util import contar_reacao
@@ -37,10 +37,21 @@ def calcular_ranking(
     emoji: str | tuple[str, ...],
     incluir_galera: bool = True,
     quantidade: int = 3,
+    desde: datetime | None = None,
+    excluir: set[str] | None = None,
 ) -> list[Colocado]:
+    """Os mais votados entre as mensagens postadas a partir de `desde` (só os memes da semana).
+
+    Mensagens em `excluir` (que já foram premiadas) não concorrem de novo.
+    """
+    desde_ms = int(desde.timestamp() * 1000) if desde else None
     colocados = []
     for mensagem in mensagens:
         if mensagem.get("type", 0) not in TIPOS_NORMAIS:
+            continue
+        if excluir and str(mensagem["id"]) in excluir:
+            continue
+        if desde_ms is not None and ms_do_snowflake(mensagem["id"]) < desde_ms:
             continue
         autor = mensagem.get("author") or {}
         registro = None
@@ -148,11 +159,21 @@ def anunciar(
     """Conta os votos dos últimos dias, posta o anúncio e registra no histórico."""
     emoji = config.reacoes.votos_do_ranking()
     inicio = quando - timedelta(days=config.ranking_dias)
+    ultimo = historico.ultimo_ranking_em()
+    if ultimo is not None and ultimo > inicio:
+        inicio = ultimo  # a semana começa no último anúncio: nada conta duas vezes
     canal = discord.canal(canal_id)
     bot_id = discord.eu()["id"]
     mensagens = discord.mensagens_desde(canal_id, int(inicio.timestamp() * 1000))
     colocados = calcular_ranking(
-        mensagens, bot_id, historico, emoji, config.ranking_incluir_galera, config.ranking_quantidade
+        mensagens,
+        bot_id,
+        historico,
+        emoji,
+        config.ranking_incluir_galera,
+        config.ranking_quantidade,
+        desde=inicio,
+        excluir=historico.ja_premiados(),
     )
     corpo, anexo = montar_anuncio(
         colocados,
@@ -166,7 +187,7 @@ def anunciar(
         config.fontes,
     )
     mensagem = discord.enviar(canal_id, corpo, anexo)
-    historico.registrar_ranking(mensagem["id"], quando)
+    historico.registrar_ranking(mensagem["id"], quando, [c.mensagem_id for c in colocados])
     if colocados:
         log(f"🏆 Meme da Semana anunciado: {descrever(colocados[0])} com {colocados[0].votos} voto(s).")
     else:

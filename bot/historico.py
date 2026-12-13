@@ -93,8 +93,20 @@ class Historico:
         self._indexar(registro)
         return registro
 
-    def registrar_ranking(self, id_mensagem: str, quando: datetime) -> None:
-        self.rankings.append({"id_mensagem": str(id_mensagem), "postado_em": quando.isoformat(timespec="seconds")})
+    def registrar_ranking(self, id_mensagem: str, quando: datetime, colocados: list[str] | None = None) -> None:
+        registro = {"id_mensagem": str(id_mensagem), "postado_em": quando.isoformat(timespec="seconds")}
+        if colocados:
+            registro["colocados"] = [str(item) for item in colocados]
+        self.rankings.append(registro)
+
+    def ultimo_ranking_em(self) -> datetime | None:
+        """Quando saiu o último Meme da Semana (o próximo só conta memes depois disso)."""
+        datas = [quando for r in self.rankings if (quando := _ler_data(r.get("postado_em")))]
+        return max(datas) if datas else None
+
+    def ja_premiados(self) -> set[str]:
+        """Mensagens que já apareceram num Meme da Semana: não concorrem de novo."""
+        return {str(item) for r in self.rankings for item in r.get("colocados", [])}
 
     def ultimo_ranking(self) -> date | None:
         """Dia (no horário de Brasília) em que saiu o último Meme da Semana."""
