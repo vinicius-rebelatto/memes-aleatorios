@@ -9,7 +9,7 @@
     "Gamingcirclejerk": 0.0,
     "HUEstation": -0.3,
     "HistoryMemes": 1.05,
-    "HolUp": 1.2,
+    "HolUp": 1.55,
     "LeagueOfMemes": 1.35,
     "MemesBR": -0.35,
     "MemesBrasil": 0.0,
@@ -33,7 +33,7 @@
     "me_irl": 0.25,
     "memes": 0.35,
     "oldpeoplefacebook": 0.0,
-    "pcmasterrace": 0.7,
+    "pcmasterrace": 1.05,
     "shittyskylines": 0.0,
     "surrealmemes": -0.7,
     "terriblefacebookmemes": -0.35,
@@ -44,9 +44,9 @@
     "⛏️ Minecraft": -0.9,
     "🇧🇷 Brasileiros": 1.8,
     "🌀 Absurdos": -0.3,
-    "🎮 Jogos em geral": 1.2,
+    "🎮 Jogos em geral": 1.35,
     "👴 Memes de velho": -0.15,
-    "💀 Humor pesado": -0.9,
+    "💀 Humor pesado": -0.75,
     "😂 Gerais": 0.15,
     "🤓 Nerd": 0.45
   },
@@ -102,13 +102,6 @@
     }
   ],
   "votos_contados": {
-    "1579271398432444498": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1579286511738687639": {
       "engracado": 0,
       "curti": 0,
@@ -719,7 +712,7 @@
       "passou_do_ponto": 0
     },
     "1581053196825137172": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -944,7 +937,7 @@
     },
     "1581717572758278386": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
@@ -978,6 +971,13 @@
       "passou_do_ponto": 0
     },
     "1581793036768382976": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1581808118864548040": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
