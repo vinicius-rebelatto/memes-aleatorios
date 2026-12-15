@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T23:00:51-03:00",
+  "atualizado_em": "2026-12-15T00:00:40-03:00",
   "regua": 4.85,
   "regua_texto": "4,8/5 🟩🟩🟨🟧🟥",
   "regua_na_semana": "ficou parada",
@@ -18,262 +18,262 @@
       "subreddit": "eu_nvr",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.328,
-      "afinidade": 2.8
+      "chance": 0.3838,
+      "afinidade": 3.0
     },
     {
       "subreddit": "DiretoDoZapZap",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.328,
+      "chance": 0.3142,
       "afinidade": 2.8
     },
     {
       "subreddit": "pcmasterrace",
       "categoria": "🎮 Jogos em geral",
       "nivel": null,
-      "chance": 0.0388,
-      "afinidade": 1.05
+      "chance": 0.0422,
+      "afinidade": 1.4
     },
     {
       "subreddit": "circojeca",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.0329,
+      "chance": 0.0315,
       "afinidade": 0.5
     },
     {
       "subreddit": "MemesBrasil",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.0283,
+      "chance": 0.0271,
       "afinidade": 0.35
     },
     {
       "subreddit": "HistoryMemes",
       "categoria": "🤓 Nerd",
       "nivel": null,
-      "chance": 0.0269,
+      "chance": 0.0211,
       "afinidade": 1.05
+    },
+    {
+      "subreddit": "HUEstation",
+      "categoria": "🇧🇷 Brasileiros",
+      "nivel": 4.0,
+      "chance": 0.0201,
+      "afinidade": 0.05
     },
     {
       "subreddit": "LeagueOfMemes",
       "categoria": "⚔️ League of Legends",
       "nivel": null,
-      "chance": 0.0243,
+      "chance": 0.019,
       "afinidade": 1.35
     },
     {
       "subreddit": "HolUp",
       "categoria": "💀 Humor pesado",
       "nivel": 5.0,
-      "chance": 0.0232,
+      "chance": 0.0182,
       "afinidade": 1.55
     },
     {
       "subreddit": "comedyheaven",
       "categoria": "🌀 Absurdos",
       "nivel": 3.0,
-      "chance": 0.0152,
+      "chance": 0.012,
       "afinidade": 0.7
-    },
-    {
-      "subreddit": "HUEstation",
-      "categoria": "🇧🇷 Brasileiros",
-      "nivel": 4.0,
-      "chance": 0.0148,
-      "afinidade": -0.3
     },
     {
       "subreddit": "jogatina",
       "categoria": "🎮 Jogos em geral",
       "nivel": null,
-      "chance": 0.0137,
+      "chance": 0.0105,
       "afinidade": 0.7
-    },
-    {
-      "subreddit": "GameMemes",
-      "categoria": "🎮 Jogos em geral",
-      "nivel": null,
-      "chance": 0.0136,
-      "afinidade": 0.0
     },
     {
       "subreddit": "ProgrammerHumor",
       "categoria": "🤓 Nerd",
       "nivel": null,
-      "chance": 0.0133,
+      "chance": 0.0105,
       "afinidade": 0.35
+    },
+    {
+      "subreddit": "GameMemes",
+      "categoria": "🎮 Jogos em geral",
+      "nivel": null,
+      "chance": 0.0104,
+      "afinidade": 0.0
     },
     {
       "subreddit": "MemesBR",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.0099,
+      "chance": 0.0095,
       "afinidade": -0.7
     },
     {
       "subreddit": "Gamingcirclejerk",
       "categoria": "🎮 Jogos em geral",
       "nivel": null,
-      "chance": 0.0096,
+      "chance": 0.0073,
       "afinidade": -0.35
     },
     {
       "subreddit": "shittyskylines",
       "categoria": "🎮 Jogos em geral",
       "nivel": null,
-      "chance": 0.0096,
+      "chance": 0.0073,
       "afinidade": -0.35
     },
     {
       "subreddit": "PrequelMemes",
       "categoria": "🤓 Nerd",
       "nivel": null,
-      "chance": 0.0066,
+      "chance": 0.0052,
       "afinidade": -0.35
     },
     {
       "subreddit": "ARAM",
       "categoria": "⚔️ League of Legends",
       "nivel": null,
-      "chance": 0.0051,
+      "chance": 0.004,
       "afinidade": 0.7
     },
     {
       "subreddit": "darkmemers",
       "categoria": "💀 Humor pesado",
       "nivel": 5.0,
-      "chance": 0.0049,
+      "chance": 0.0039,
       "afinidade": 0.0
     },
     {
       "subreddit": "OldPeopleFacebook",
       "categoria": "👴 Memes de velho",
       "nivel": 2.0,
-      "chance": 0.0048,
+      "chance": 0.0038,
       "afinidade": 0.0
     },
     {
       "subreddit": "boomershumor",
       "categoria": "👴 Memes de velho",
       "nivel": 2.0,
-      "chance": 0.0048,
+      "chance": 0.0038,
       "afinidade": 0.0
     },
     {
       "subreddit": "memes",
       "categoria": "😂 Gerais",
       "nivel": 2.0,
-      "chance": 0.0043,
+      "chance": 0.0034,
       "afinidade": 0.35
     },
     {
       "subreddit": "wholesomememes",
       "categoria": "😂 Gerais",
       "nivel": 2.0,
-      "chance": 0.0043,
+      "chance": 0.0034,
       "afinidade": 0.35
     },
     {
       "subreddit": "me_irl",
       "categoria": "😂 Gerais",
       "nivel": 2.0,
-      "chance": 0.0038,
+      "chance": 0.0031,
       "afinidade": 0.25
-    },
-    {
-      "subreddit": "PhoenixSC",
-      "categoria": "⛏️ Minecraft",
-      "nivel": null,
-      "chance": 0.0037,
-      "afinidade": -1.05
     },
     {
       "subreddit": "surrealmemes",
       "categoria": "🌀 Absurdos",
       "nivel": 3.0,
-      "chance": 0.0037,
+      "chance": 0.0029,
       "afinidade": -0.7
     },
     {
       "subreddit": "ComedyCemetery",
       "categoria": "🌀 Absurdos",
       "nivel": 3.0,
-      "chance": 0.0037,
+      "chance": 0.0029,
       "afinidade": -0.7
+    },
+    {
+      "subreddit": "PhoenixSC",
+      "categoria": "⛏️ Minecraft",
+      "nivel": null,
+      "chance": 0.0029,
+      "afinidade": -1.05
     },
     {
       "subreddit": "dankmemes",
       "categoria": "💀 Humor pesado",
       "nivel": 4.0,
-      "chance": 0.0035,
+      "chance": 0.0027,
       "afinidade": -0.35
     },
     {
       "subreddit": "2meirl4meirl",
       "categoria": "💀 Humor pesado",
       "nivel": 4.0,
-      "chance": 0.0035,
+      "chance": 0.0027,
       "afinidade": -0.35
     },
     {
       "subreddit": "terriblefacebookmemes",
       "categoria": "👴 Memes de velho",
       "nivel": 2.0,
-      "chance": 0.0034,
+      "chance": 0.0027,
       "afinidade": -0.35
     },
     {
       "subreddit": "BikiniBottomTwitter",
       "categoria": "😂 Gerais",
       "nivel": 2.0,
-      "chance": 0.003,
+      "chance": 0.0024,
       "afinidade": 0.0
     },
     {
       "subreddit": "MinecraftMemes",
       "categoria": "⛏️ Minecraft",
       "nivel": null,
-      "chance": 0.0028,
+      "chance": 0.0022,
       "afinidade": -1.35
     },
     {
       "subreddit": "funny",
       "categoria": "😂 Gerais",
       "nivel": 2.0,
-      "chance": 0.0021,
+      "chance": 0.0017,
       "afinidade": -0.35
     },
     {
       "subreddit": "Minecraft2",
       "categoria": "⛏️ Minecraft",
       "nivel": null,
-      "chance": 0.0013,
+      "chance": 0.001,
       "afinidade": -1.4
     },
     {
       "subreddit": "SKTT1",
       "categoria": "⚔️ League of Legends",
       "nivel": null,
-      "chance": 0.0009,
+      "chance": 0.0007,
       "afinidade": -1.05
     }
   ],
   "categorias": {
-    "🇧🇷 Brasileiros": 0.7418,
-    "🎮 Jogos em geral": 0.0853,
-    "🤓 Nerd": 0.0468,
-    "💀 Humor pesado": 0.035,
-    "⚔️ League of Legends": 0.0302,
-    "🌀 Absurdos": 0.0226,
-    "😂 Gerais": 0.0175,
-    "👴 Memes de velho": 0.0129,
-    "⛏️ Minecraft": 0.0078
+    "🇧🇷 Brasileiros": 0.7862,
+    "🎮 Jogos em geral": 0.0777,
+    "🤓 Nerd": 0.0367,
+    "💀 Humor pesado": 0.0275,
+    "⚔️ League of Legends": 0.0237,
+    "🌀 Absurdos": 0.0178,
+    "😂 Gerais": 0.0139,
+    "👴 Memes de velho": 0.0103,
+    "⛏️ Minecraft": 0.0061
   },
   "em_alta": [
-    "DiretoDoZapZap",
-    "eu_nvr"
+    "eu_nvr",
+    "DiretoDoZapZap"
   ],
   "em_baixa": [
     "Minecraft2",
@@ -333,6 +333,7 @@
     "https://redd.it/1yii4ue",
     "https://redd.it/1ykeuzn",
     "https://redd.it/1ykr0f0",
-    "https://redd.it/1ykeuti"
+    "https://redd.it/1ykeuti",
+    "https://redd.it/1yiu57q"
   ]
 }
