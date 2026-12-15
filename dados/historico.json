@@ -5027,6 +5027,18 @@
       "votos_reddit": 67,
       "nivel": 4.0,
       "postado_em": "2026-12-15T14:00:40-03:00"
+    },
+    {
+      "id_mensagem": "1582457417520775288",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1yl62z0",
+      "subreddit": "ProgrammerHumor",
+      "categoria": "🤓 Nerd",
+      "titulo": "learningAboutLambdas",
+      "link": "https://redd.it/1yl62z0",
+      "imagem": "https://i.redd.it/4icot35j4n7i1.png",
+      "votos_reddit": 4141,
+      "postado_em": "2026-12-15T15:00:43-03:00"
     }
   ],
   "rankings": [
