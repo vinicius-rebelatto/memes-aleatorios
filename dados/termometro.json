@@ -2,18 +2,18 @@
   "regua": 4.85,
   "afinidade": {
     "2meirl4meirl": -0.35,
-    "ARAM": 0.7,
+    "ARAM": 1.05,
     "BikiniBottomTwitter": 0.0,
     "ComedyCemetery": -0.7,
     "DiretoDoZapZap": 2.8,
-    "Gamingcirclejerk": -0.35,
+    "Gamingcirclejerk": -0.7,
     "HUEstation": 0.05,
     "HistoryMemes": 1.05,
     "HolUp": 1.55,
     "LeagueOfMemes": 1.35,
     "MemesBR": -0.7,
     "MemesBrasil": 0.35,
-    "Minecraft2": -1.4,
+    "Minecraft2": -1.75,
     "MinecraftMemes": -1.35,
     "PhoenixSC": -1.05,
     "PrequelMemes": -0.35,
@@ -22,16 +22,16 @@
     "ShitpostBR": -1.0,
     "boomershumor": 0.0,
     "circojeca": 0.5,
-    "comedyheaven": 0.7,
+    "comedyheaven": 0.35,
     "dankmemes": -0.35,
     "darkmemers": 0.0,
     "dontstarve": -1.45,
     "eu_nvr": 3.0,
     "funny": -0.35,
     "gamememes": 1.4,
-    "jogatina": 0.7,
+    "jogatina": 0.35,
     "me_irl": 0.25,
-    "memes": 0.35,
+    "memes": 0.7,
     "oldpeoplefacebook": 0.0,
     "pcmasterrace": 1.4,
     "shittyskylines": -0.7,
@@ -40,14 +40,14 @@
     "wholesomememes": 0.35
   },
   "afinidade_categorias": {
-    "⚔️ League of Legends": 0.3,
-    "⛏️ Minecraft": -1.05,
+    "⚔️ League of Legends": 0.45,
+    "⛏️ Minecraft": -1.2,
     "🇧🇷 Brasileiros": 2.4,
-    "🌀 Absurdos": -0.3,
-    "🎮 Jogos em geral": 1.05,
+    "🌀 Absurdos": -0.45,
+    "🎮 Jogos em geral": 0.75,
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -0.75,
-    "😂 Gerais": 0.15,
+    "😂 Gerais": 0.3,
     "🤓 Nerd": 0.45
   },
   "evolucao": [
@@ -102,13 +102,6 @@
     }
   ],
   "votos_contados": {
-    "1580026386398183444": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1580041526950633603": {
       "engracado": 0,
       "curti": 0,
@@ -378,7 +371,7 @@
     "1580796485757436017": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -413,7 +406,7 @@
     "1580962583618388029": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -434,7 +427,7 @@
     "1581007881518710874": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -902,7 +895,7 @@
     },
     "1582381937685696613": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
@@ -917,7 +910,7 @@
     "1582412136796135624": {
       "engracado": 0,
       "curti": 0,
-      "sem_graca": 0,
+      "sem_graca": 1,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
@@ -981,6 +974,13 @@
       "engracado": 0,
       "curti": 0,
       "sem_graca": 1,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1582563114950590655": {
+      "engracado": 1,
+      "curti": 0,
+      "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     }
