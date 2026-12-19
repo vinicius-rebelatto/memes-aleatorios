@@ -26,7 +26,7 @@ categorias:
     nivel: 4
     peso: 1.5
     fontes:
-      - {subreddit: SemContexto, peso: 3}  # novo e indicado pela galera: começa com mais chance
+      - {subreddit: SemContexto, peso: 15}  # indicado pela galera: bem mais chance
       - shitpostbrasil
       - MemesBrasil
       - MemesBR
