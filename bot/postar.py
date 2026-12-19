@@ -260,6 +260,19 @@ def diagnosticar_fontes(config: Config, termometro: Termometro, historico: Histo
 
 
 def simular(config: Config, historico: Historico, termometro: Termometro) -> int:
+    import collections, json as _j
+    for sub in ("SemContexto", "HolUp", "dankmemes", "memes"):
+        r = requests.get(f"https://meme-api.com/gimme/{sub}/50", timeout=30)
+        dados = r.json()
+        memes = dados.get("memes", [])
+        print("RAW", sub, r.status_code, len(memes), collections.Counter(m["url"].split("/")[2] + ":" + m["url"].rsplit(".", 1)[-1][:5] for m in memes))
+        for m in memes[:50]:
+            if not m["url"].lower().split("?")[0].endswith((".jpg", ".jpeg", ".png", ".gif", ".webp")):
+                print("NAOIMG", sub, m["ups"], m["url"], m.get("preview", [])[-1:] , m["title"][:50])
+        if memes:
+            print("CHAVES", sorted(memes[0].keys()))
+    for t in ("https://v.redd.it/x/DASH_720.mp4",):
+        pass
     diagnosticar_fontes(config, termometro, historico)
     meme = escolher_meme(config, historico.ja_postado, termometro=termometro, permitir_nsfw=False)
     if meme is None:
