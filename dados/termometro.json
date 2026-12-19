@@ -30,7 +30,7 @@
     "funny": -0.35,
     "gamememes": 1.4,
     "jogatina": 0.35,
-    "me_irl": 0.25,
+    "me_irl": 0.6,
     "memes": 0.7,
     "oldpeoplefacebook": 0.0,
     "pcmasterrace": 1.05,
@@ -47,7 +47,7 @@
     "🎮 Jogos em geral": 0.6,
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -0.75,
-    "😂 Gerais": 0.3,
+    "😂 Gerais": 0.45,
     "🤓 Nerd": 0.45
   },
   "evolucao": [
@@ -102,20 +102,6 @@
     }
   ],
   "votos_contados": {
-    "1581294744145895464": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1581309845389181120": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 1,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1581324959286951976": {
       "engracado": 0,
       "curti": 0,
@@ -936,7 +922,7 @@
       "passou_do_ponto": 0
     },
     "1583635168634085376": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -978,6 +964,13 @@
       "passou_do_ponto": 0
     },
     "1583816368204025967": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1583831474522816635": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
