@@ -25,7 +25,15 @@ categorias:
   "🇧🇷 Brasileiros":
     nivel: 4
     peso: 1.5
-    fontes: [SemContexto, shitpostbrasil, MemesBrasil, MemesBR, eu_nvr, circojeca, HUEstation, DiretoDoZapZap]
+    fontes:
+      - {subreddit: SemContexto, peso: 3}  # novo e indicado pela galera: começa com mais chance
+      - shitpostbrasil
+      - MemesBrasil
+      - MemesBR
+      - eu_nvr
+      - circojeca
+      - HUEstation
+      - DiretoDoZapZap
 
   "💀 Humor pesado":
     nivel: 5
