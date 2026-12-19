@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T14:00:44-03:00",
+  "atualizado_em": "2026-12-19T15:00:45-03:00",
   "regua": 4.85,
   "regua_texto": "4,8/5 🟩🟩🟨🟧🟥",
   "regua_na_semana": "ficou parada",
@@ -18,36 +18,36 @@
       "subreddit": "eu_nvr",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.407,
+      "chance": 0.2934,
       "afinidade": 3.0
     },
     {
       "subreddit": "DiretoDoZapZap",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.3332,
+      "chance": 0.2402,
       "afinidade": 2.8
+    },
+    {
+      "subreddit": "SemContexto",
+      "categoria": "🇧🇷 Brasileiros",
+      "nivel": 4.0,
+      "chance": 0.2191,
+      "afinidade": 0.0
     },
     {
       "subreddit": "circojeca",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.0334,
+      "chance": 0.0241,
       "afinidade": 0.5
     },
     {
       "subreddit": "MemesBrasil",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.0288,
+      "chance": 0.0207,
       "afinidade": 0.35
-    },
-    {
-      "subreddit": "HUEstation",
-      "categoria": "🇧🇷 Brasileiros",
-      "nivel": 4.0,
-      "chance": 0.0213,
-      "afinidade": 0.05
     },
     {
       "subreddit": "pcmasterrace",
@@ -64,11 +64,18 @@
       "afinidade": 1.05
     },
     {
-      "subreddit": "MemesBR",
+      "subreddit": "HUEstation",
       "categoria": "🇧🇷 Brasileiros",
       "nivel": 4.0,
-      "chance": 0.0143,
-      "afinidade": -0.35
+      "chance": 0.0154,
+      "afinidade": 0.05
+    },
+    {
+      "subreddit": "shitpostbrasil",
+      "categoria": "🇧🇷 Brasileiros",
+      "nivel": 4.0,
+      "chance": 0.0146,
+      "afinidade": 0.0
     },
     {
       "subreddit": "LeagueOfMemes",
@@ -83,6 +90,13 @@
       "nivel": 5.0,
       "chance": 0.0139,
       "afinidade": 1.2
+    },
+    {
+      "subreddit": "MemesBR",
+      "categoria": "🇧🇷 Brasileiros",
+      "nivel": 4.0,
+      "chance": 0.0103,
+      "afinidade": -0.35
     },
     {
       "subreddit": "ProgrammerHumor",
@@ -280,7 +294,6 @@
     "MinecraftMemes"
   ],
   "recentes": [
-    "https://redd.it/1ylxh55",
     "https://redd.it/1ylsrnp",
     "https://redd.it/1ylskij",
     "https://redd.it/1ylhq6s",
@@ -334,6 +347,7 @@
     "https://redd.it/1yes4nf",
     "https://redd.it/1yngxnh",
     "https://redd.it/1yo038x",
-    "https://redd.it/1yonmrf"
+    "https://redd.it/1yonmrf",
+    "https://redd.it/1ygu7zt"
   ]
 }
