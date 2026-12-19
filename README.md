@@ -47,7 +47,7 @@ Os memes vêm de **categorias**, cada uma com 3 ou mais subreddits (lista comple
 
 | Categoria          | Nível        | Subreddits                                                                  |
 | ------------------ | ------------ | --------------------------------------------------------------------------- |
-| 🇧🇷 Brasileiros     | 4            | MemesBrasil, MemesBR, eu_nvr, circojeca, HUEstation, DiretoDoZapZap         |
+| 🇧🇷 Brasileiros     | 4            | SemContexto, MemesBrasil, MemesBR, eu_nvr, circojeca, HUEstation, DiretoDoZapZap |
 | 💀 Humor pesado    | 5            | HolUp, darkmemers, dankmemes, 2meirl4meirl                                  |
 | 😂 Gerais          | 2            | memes, me_irl, BikiniBottomTwitter, funny, wholesomememes                   |
 | 🌀 Absurdos        | 3            | surrealmemes, comedyheaven, ComedyCemetery                                  |

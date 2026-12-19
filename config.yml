@@ -25,7 +25,7 @@ categorias:
   "🇧🇷 Brasileiros":
     nivel: 4
     peso: 1.5
-    fontes: [MemesBrasil, MemesBR, eu_nvr, circojeca, HUEstation, DiretoDoZapZap]
+    fontes: [SemContexto, MemesBrasil, MemesBR, eu_nvr, circojeca, HUEstation, DiretoDoZapZap]
 
   "💀 Humor pesado":
     nivel: 5
