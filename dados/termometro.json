@@ -19,7 +19,7 @@
     "PrequelMemes": -0.35,
     "ProgrammerHumor": 0.35,
     "SKTT1": -1.05,
-    "SemContexto": 0.0,
+    "SemContexto": 0.7,
     "ShitpostBR": -1.0,
     "boomershumor": 0.0,
     "circojeca": 0.5,
@@ -32,9 +32,9 @@
     "gamememes": 1.4,
     "jogatina": 0.35,
     "me_irl": 0.6,
-    "memes": 0.7,
+    "memes": 1.05,
     "oldpeoplefacebook": 0.0,
-    "pcmasterrace": 1.05,
+    "pcmasterrace": 1.4,
     "shittyskylines": -0.7,
     "surrealmemes": -0.7,
     "terriblefacebookmemes": -0.35,
@@ -43,12 +43,12 @@
   "afinidade_categorias": {
     "⚔️ League of Legends": 0.15,
     "⛏️ Minecraft": -1.2,
-    "🇧🇷 Brasileiros": 2.55,
+    "🇧🇷 Brasileiros": 2.85,
     "🌀 Absurdos": -0.45,
-    "🎮 Jogos em geral": 0.6,
+    "🎮 Jogos em geral": 0.75,
     "👴 Memes de velho": -0.15,
     "💀 Humor pesado": -0.75,
-    "😂 Gerais": 0.45,
+    "😂 Gerais": 0.6,
     "🤓 Nerd": 0.45
   },
   "evolucao": [
@@ -938,13 +938,13 @@
     },
     "1583906980291158026": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
     },
     "1583922101327499274": {
-      "engracado": 0,
+      "engracado": 1,
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
@@ -973,7 +973,14 @@
     },
     "1583982478283247686": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1583997645800739030": {
+      "engracado": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
