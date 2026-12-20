@@ -19,7 +19,7 @@
     "PrequelMemes": -0.35,
     "ProgrammerHumor": 0.35,
     "SKTT1": -1.05,
-    "SemContexto": 0.7,
+    "SemContexto": 1.05,
     "ShitpostBR": -1.0,
     "boomershumor": 0.0,
     "circojeca": 0.5,
@@ -43,7 +43,7 @@
   "afinidade_categorias": {
     "⚔️ League of Legends": 0.15,
     "⛏️ Minecraft": -1.2,
-    "🇧🇷 Brasileiros": 2.85,
+    "🇧🇷 Brasileiros": 3.0,
     "🌀 Absurdos": -0.45,
     "🎮 Jogos em geral": 0.75,
     "👴 Memes de velho": -0.15,
@@ -103,13 +103,6 @@
     }
   ],
   "votos_contados": {
-    "1581475973650714714": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1581491030161629309": {
       "engracado": 0,
       "curti": 0,
@@ -938,7 +931,7 @@
     },
     "1583906980291158026": {
       "engracado": 0,
-      "curti": 1,
+      "curti": 2,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
@@ -981,6 +974,13 @@
     "1583997645800739030": {
       "engracado": 0,
       "curti": 1,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1584012674151227563": {
+      "engracado": 0,
+      "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
