@@ -6223,6 +6223,19 @@
       "votos_reddit": 40142,
       "nivel": 2.0,
       "postado_em": "2026-12-20T20:00:45-03:00"
+    },
+    {
+      "id_mensagem": "1584359950027591783",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1yor52p",
+      "subreddit": "MemesBR",
+      "categoria": "🇧🇷 Brasileiros",
+      "titulo": "Capaz",
+      "link": "https://redd.it/1yor52p",
+      "imagem": "https://i.redd.it/yddporepij8i1.png",
+      "votos_reddit": 183,
+      "nivel": 4.0,
+      "postado_em": "2026-12-20T21:00:44-03:00"
     }
   ],
   "rankings": [
@@ -6251,6 +6264,15 @@
         "1580086822552211556",
         "1580237791017828375",
         "1581053196825137172"
+      ]
+    },
+    {
+      "id_mensagem": "1584359978519629967",
+      "postado_em": "2026-12-20T21:00:44-03:00",
+      "colocados": [
+        "1582140359054463037",
+        "1583906980291158026",
+        "1582049776873251069"
       ]
     }
   ]
