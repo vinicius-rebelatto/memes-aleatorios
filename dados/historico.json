@@ -6542,6 +6542,19 @@
       "nivel": 5.0,
       "nsfw": true,
       "postado_em": "2026-12-22T11:00:47-03:00"
+    },
+    {
+      "id_mensagem": "1584948895748980870",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1yr0rfd",
+      "subreddit": "SemContexto",
+      "categoria": "🇧🇷 Brasileiros",
+      "titulo": "Firmeza",
+      "link": "https://redd.it/1yr0rfd",
+      "imagem": "https://i.redd.it/zgxla41q849i1.png",
+      "votos_reddit": 55,
+      "nivel": 4.0,
+      "postado_em": "2026-12-22T12:00:58-03:00"
     }
   ],
   "rankings": [
