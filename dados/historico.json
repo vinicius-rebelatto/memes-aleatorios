@@ -6528,6 +6528,20 @@
       "votos_reddit": 35,
       "nivel": 4.0,
       "postado_em": "2026-12-22T10:00:44-03:00"
+    },
+    {
+      "id_mensagem": "1584933749177716909",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1yqvkaz",
+      "subreddit": "HolUp",
+      "categoria": "💀 Humor pesado",
+      "titulo": "Okay this is dark...",
+      "link": "https://redd.it/1yqvkaz",
+      "imagem": "https://i.redd.it/q65hecf6r29i1.png",
+      "votos_reddit": 3392,
+      "nivel": 5.0,
+      "nsfw": true,
+      "postado_em": "2026-12-22T11:00:47-03:00"
     }
   ],
   "rankings": [
