@@ -107,34 +107,6 @@
     }
   ],
   "votos_contados": {
-    "1582170558597038261": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1582185624251662407": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1582200758902726827": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
-    "1582215854937079848": {
-      "engracado": 1,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1582230909686653001": {
       "engracado": 0,
       "curti": 0,
@@ -983,6 +955,13 @@
       "passou_do_ponto": 0
     },
     "1584692182952976404": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1584707264642814133": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
