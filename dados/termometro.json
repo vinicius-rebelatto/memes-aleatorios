@@ -1,5 +1,5 @@
 {
-  "regua": 4.7,
+  "regua": 4.55,
   "afinidade": {
     "2meirl4meirl": -0.35,
     "ARAM": 0.7,
@@ -11,7 +11,7 @@
     "HistoryMemes": 1.05,
     "HolUp": 1.2,
     "LeagueOfMemes": 1.0,
-    "MemesBR": -0.35,
+    "MemesBR": 0.0,
     "MemesBrasil": 0.35,
     "Minecraft2": -1.75,
     "MinecraftMemes": -1.35,
@@ -104,16 +104,13 @@
     {
       "quando": "2026-12-20T20:00:45-03:00",
       "regua": 4.7
+    },
+    {
+      "quando": "2026-12-25T13:00:50-03:00",
+      "regua": 4.55
     }
   ],
   "votos_contados": {
-    "1583499323935555744": {
-      "engracado": 0,
-      "curti": 0,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1583514409265795296": {
       "engracado": 0,
       "curti": 0,
@@ -924,11 +921,11 @@
       "curti": 0,
       "sem_graca": 0,
       "mais_pesado": 0,
-      "passou_do_ponto": 0
+      "passou_do_ponto": 1
     },
     "1585839728488616048": {
       "engracado": 0,
-      "curti": 0,
+      "curti": 1,
       "sem_graca": 0,
       "mais_pesado": 0,
       "passou_do_ponto": 0
@@ -969,6 +966,13 @@
       "passou_do_ponto": 0
     },
     "1586020913504067666": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1586036012897931392": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
