@@ -7424,6 +7424,20 @@
       "votos_reddit": 30,
       "nivel": 4.0,
       "postado_em": "2026-12-26T09:00:47-03:00"
+    },
+    {
+      "id_mensagem": "1586368202106077236",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1ytnkjj",
+      "subreddit": "eu_nvr",
+      "categoria": "🇧🇷 Brasileiros",
+      "titulo": "Eu_nvr",
+      "link": "https://redd.it/1ytnkjj",
+      "imagem": "https://i.redd.it/k2kz9ysyrs9i1.png",
+      "votos_reddit": 35,
+      "nivel": 5.0,
+      "nsfw": true,
+      "postado_em": "2026-12-26T10:00:48-03:00"
     }
   ],
   "rankings": [
