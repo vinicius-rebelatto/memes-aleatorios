@@ -7791,6 +7791,18 @@
       "imagem": "https://i.redd.it/8tbm16vi9t9i1.png",
       "votos_reddit": 713,
       "postado_em": "2026-12-27T20:00:43-03:00"
+    },
+    {
+      "id_mensagem": "1586896712142823516",
+      "fonte": "reddit",
+      "chave": "https://redd.it/1yulzai",
+      "subreddit": "ProgrammerHumor",
+      "categoria": "🤓 Nerd",
+      "titulo": "noCrumblesLeft",
+      "link": "https://redd.it/1yulzai",
+      "imagem": "https://i.redd.it/41rpyxcqv1ai1.png",
+      "votos_reddit": 3802,
+      "postado_em": "2026-12-27T21:00:51-03:00"
     }
   ],
   "rankings": [
@@ -7828,6 +7840,13 @@
         "1582140359054463037",
         "1583906980291158026",
         "1582049776873251069"
+      ]
+    },
+    {
+      "id_mensagem": "1586896730681512051",
+      "postado_em": "2026-12-27T21:00:51-03:00",
+      "colocados": [
+        "1585839728488616048"
       ]
     }
   ]
