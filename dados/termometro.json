@@ -111,13 +111,6 @@
     }
   ],
   "votos_contados": {
-    "1585839728488616048": {
-      "engracado": 0,
-      "curti": 1,
-      "sem_graca": 0,
-      "mais_pesado": 0,
-      "passou_do_ponto": 0
-    },
     "1585854822521901179": {
       "engracado": 0,
       "curti": 0,
@@ -987,6 +980,13 @@
       "passou_do_ponto": 0
     },
     "1588361416656560268": {
+      "engracado": 0,
+      "curti": 0,
+      "sem_graca": 0,
+      "mais_pesado": 0,
+      "passou_do_ponto": 0
+    },
+    "1588376414720368670": {
       "engracado": 0,
       "curti": 0,
       "sem_graca": 0,
